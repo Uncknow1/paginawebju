@@ -1,0 +1,92 @@
+/* Reset básico e importação de fontes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1a; /* Fundo escuro e sombrio */
+    color: #ccc; /* Texto cinza claro */
+    font-family: 'Roboto Mono', monospace; /* Fonte monoespaçada para efeito de terminal/diário */
+    line-height: 1.6;
+    background-image: url('i.imgur.com'); /* Imagem de fundo sutil de cidade destruída */
+    background-size: cover;
+    background-attachment: fixed;
+    background-blend-mode: overlay;
+}
+
+/* Estilo do Cabeçalho */
+.apocalypse-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgba(0, 0, 0, 0.8); /* Fundo semi-transparente */
+    border-bottom: 3px solid #d9534f; /* Borda vermelha de alerta */
+}
+
+.apocalypse-header h1 {
+    font-family: 'Creepster', cursive; /* Fonte assustadora para o título principal */
+    font-size: 4rem;
+    color: #e74c3c;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* Layout principal */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.ruin-card {
+    background-color: rgba(30, 30, 30, 0.9);
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    flex: 1;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.ruin-card h2 {
+    color: #d9534f;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #d9534f;
+    padding-bottom: 5px;
+}
+
+.ruin-card p {
+    font-size: 0.9rem;
+}
+
+/* Espaços para imagens temáticas */
+.house-image, .street-image {
+    height: 150px;
+    margin-top: 15px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #666;
+}
+
+.house-image {
+    /* Imagem de uma casa abandonada (URL de exemplo) */
+    background-image: url('i.imgur.com');
+}
+
+.street-image {
+    /* Imagem de uma rua destruída (URL de exemplo) */
+    background-image: url('i.imgur.com');
+}
+
+
+/* Rodapé */
+.apocalypse-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.9);
+    margin-top: 40px;
+    font-size: 0.8rem;
+    border-top: 1px solid #444;
+}
